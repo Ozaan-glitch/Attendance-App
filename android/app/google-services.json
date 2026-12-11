@@ -1,32 +1,14 @@
 {
   "project_info": {
-    "project_number": "631032214664",
-    "project_id": "attendanceapp-78050",
-    "storage_bucket": "attendanceapp-78050.firebasestorage.app"
+    "project_number": "67156985418",
+    "firebase_url": "https://absensi-3d768-default-rtdb.firebaseio.com",
+    "project_id": "absensi-3d768",
+    "storage_bucket": "absensi-3d768.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:631032214664:android:c7ffa1355f37b419b55b3d",
-        "android_client_info": {
-          "package_name": "com.example.attandance_app"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyCiSFQQBVkONMyjUffxOMkpqtzhq83RJUU"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:631032214664:android:b60d4a262a6ae4b1b55b3d",
+        "mobilesdk_app_id": "1:67156985418:android:db4f96d54b1fc0190708b3",
         "android_client_info": {
           "package_name": "com.example.attendance_app"
         }
@@ -34,7 +16,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCiSFQQBVkONMyjUffxOMkpqtzhq83RJUU"
+          "current_key": "AIzaSyBpyMyekt6CzEdBcuKtl-XpdAq-iGGDono"
         }
       ],
       "services": {
